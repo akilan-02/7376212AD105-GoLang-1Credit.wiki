@@ -57,3 +57,5 @@ _**OUTPUT:**_
 
 _**DOCKER IMAGES:**_
 ![D IMAGES](https://github.com/akilan-02/Reg-Num-GoLang-1Credit/assets/118260365/c0604983-9761-4eb4-a0d6-4460e9d71ca0)
+_**2:**_
+![image](https://github.com/akilan-02/Reg-Num-GoLang-1Credit/assets/118260365/7f388ecd-6487-498d-91f8-6f453b0ca035)
