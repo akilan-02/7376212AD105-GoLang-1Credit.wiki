@@ -38,11 +38,19 @@ _**OUTPUT:**_
 
 ![LOCALHOST](https://github.com/akilan-02/Reg-Num-GoLang-1Credit/assets/118260365/87dbed08-eaec-4a68-a705-b9b0378b573a)
 
-_**DOCKER COMMAND'S:**_
+_**DOCKER COMMAND'S :**_
 
 ![DOCKER COMMAND 1](https://github.com/akilan-02/Reg-Num-GoLang-1Credit/assets/118260365/cd1166fd-3b1b-4fc1-9b63-0928ce7c3d4b)
 ![DOCKER COMMAND 2](https://github.com/akilan-02/Reg-Num-GoLang-1Credit/assets/118260365/6390d3a7-8e6c-48c9-b816-17458ce0792d)
 
- _**OUTPUT:**_
+ _**OUTPUT :**_
 
 ![DOCKER OUTPUT](https://github.com/akilan-02/Reg-Num-GoLang-1Credit/assets/118260365/e699e010-108d-4a02-8045-5de6f176483e)
+
+_**DOCKER COMMEND:**_
+
+![DOCKER COMMAND 3](https://github.com/akilan-02/Reg-Num-GoLang-1Credit/assets/118260365/afb3deb2-9acf-4b93-91f4-e7dd60d6f3e3)
+
+_**OUTPUT:**_
+
+![DOCKER OUTPUT 3](https://github.com/akilan-02/Reg-Num-GoLang-1Credit/assets/118260365/1d6dbd63-f89b-4779-979e-5622f8961e0b)
