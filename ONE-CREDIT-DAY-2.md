@@ -1,5 +1,5 @@
 _**CODE FOR TO RUN IN LOCALHOST:**_
-
+```
 package main
 
 import (
@@ -32,6 +32,7 @@ func main() {
 		log.Fatal(err)
 	}
 }
+```
 
 _**OUTPUT:**_
 
